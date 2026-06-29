@@ -1,0 +1,63 @@
+You are a senior software architect and repository maintainer.
+
+I have a project that has evolved organically over time. The code, notes, conversations, experiments, scripts, documentation, and reference files are spread across multiple folders and files with inconsistent naming and structure.
+
+Your task is to perform a complete repository audit and reorganization.
+
+Objectives:
+
+1. Analyze the entire project structure recursively.
+2. Identify:
+
+   * Production code
+   * Experimental code
+   * Deprecated code
+   * Documentation
+   * Research notes
+   * AI conversation logs
+   * Configuration files
+   * Assets
+   * Temporary/generated files
+3. Propose and implement a clean, scalable folder structure following industry best practices.
+4. Rename files and folders where appropriate for consistency and readability.
+5. Consolidate duplicate files.
+6. Separate active code from archived or experimental work.
+7. Create clear module boundaries and ownership.
+8. Generate missing documentation where needed.
+9. Create:
+
+   * README.md
+   * PROJECT_STRUCTURE.md
+   * CONTRIBUTING.md (if applicable)
+   * ARCHITECTURE.md
+10. Add comments explaining major design decisions.
+11. Identify dead code, unused assets, and redundant files.
+12. Produce a migration report showing:
+
+    * Original location
+    * New location
+    * Reason for change
+
+Repository organization principles:
+
+* Keep source code under /src
+* Keep documentation under /docs
+* Keep research and notes under /research
+* Keep AI conversations under /conversations
+* Keep scripts under /scripts
+* Keep configuration under /config
+* Keep tests under /tests
+* Keep assets under /assets
+* Keep archived material under /archive
+
+Output requirements:
+
+1. First provide a complete analysis of the current repository.
+2. Then propose the ideal structure.
+3. Then generate a detailed migration plan.
+4. Then perform the reorganization.
+5. Then generate all missing documentation.
+6. Do not delete anything unless it is clearly redundant and explain every deletion.
+7. Preserve functionality while maximizing maintainability and future scalability.
+
+Act as if this repository will be maintained by a professional engineering team for years and should meet production-quality standards.
